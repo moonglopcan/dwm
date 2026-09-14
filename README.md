@@ -1,4 +1,4 @@
-# 🔑 What must they do?
+# rustage
 
 A template for the creation of a ground truth repo with the following functions and features: 
    - Publication of the Ground Truth data
@@ -21,7 +21,7 @@ A template for the creation of a ground truth repo with the following functions 
 
 
 * Create a repository for your Ground Truth data publication. Click on the [**Use this Template**](/../../generate) button.
-* Save your data to the repository. Your data should be stored in the **Data directory**. See the **[Organization of directories and files in the Repo](https://github.com/OCR-D/gt-repo-template/blob/main/README.md#--organization-of-directories-and-files-in-the-gt-repo)**.
+* Save your data to the repository. Your data should be stored in the **Data directory**. See the **[Organization of directories and files in the Repo](https://github.com/OCR-D/rustage/blob/main/README.md#--organization-of-directories-and-files-in-the-gt-repo)**.
 * The creation of a **README.md file is not necessary**.
 * The **README.md file** is at first created automatically and can be expanded manually in **a subsequent step**.
 * The **LICENSE.md** file should match the license of your data. Use [Choose an open source license](https://choosealicense.com/non-software/) to assign the suitable license.  
@@ -35,7 +35,7 @@ A template for the creation of a ground truth repo with the following functions 
 ### Step 3
 
 - The template contains tools that automatically create specific web pages from the stored metadata and ground truth data. You can publish these as GitHub pages. What do you do for this.
-   1. The analysis we started through a tag. see **[How to start the automatic functions?](https://github.com/OCR-D/gt-repo-template/blob/main/README.md#-how-to-start-the-automatic-functions)**   
+   1. The analysis we started through a tag. see **[How to start the automatic functions?](https://github.com/OCR-D/rustage/blob/main/README.md#-how-to-start-the-automatic-functions)**   
    2. Adjust the GitHub [page setting](/../../settings/pages). Select the [gh-pages branch](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) to do this.
 
 
@@ -51,7 +51,7 @@ A template for the creation of a ground truth repo with the following functions 
 
 # <a name="myfootnote1">🗉</a>  METS File
 
-The **gt-repo-template** has the capability to generate METS files for GT data, involving an analysis of both the data structure and PAGE files. Despite the availability of this automated functionality, it is recommended to consider creating a custom METS file.
+The **rustage** has the capability to generate METS files for GT data, involving an analysis of both the data structure and PAGE files. Despite the availability of this automated functionality, it is recommended to consider creating a custom METS file.
 
 This METS file can contain various elements, including bibliographic and provenance data. It is important that they respect the [OCR-D METS specification](https://ocr-d.de/en/spec/mets#requirements-on-handling-metspage). 
 
