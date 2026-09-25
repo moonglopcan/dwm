@@ -1,4 +1,4 @@
-# geometrizing
+# HackerRank
 
 A template for the creation of a ground truth repo with the following functions and features: 
    - Publication of the Ground Truth data
